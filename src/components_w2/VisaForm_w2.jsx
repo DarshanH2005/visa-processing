@@ -14,6 +14,7 @@ import Frame1321314586 from './Frame1321314586';
 import NewVisaDetailsSection from './NewVisaDetailsSection';
 import Frame1321314628 from './Frame1321314628';
 import Frame1321314629 from './Frame1321314629';
+import AttachmentCard from './Frame1272628366_w2';
 
 const Field = ({ label, required, children, className = '' }) => (
   <div className={`form-field ${className}`.trim()}>
@@ -72,23 +73,15 @@ const VisaForm = () => {
           per request — keep Attachment and upload card below. */}
 
       <h3 className="section-heading">Attachment</h3>
-      <div className="_uploadContainer_8c07k_1" style={{ marginTop: 8 }}>
-        <div className="_uploadInner_8c07k_21">
-          <div className="_uploadContent_8c07k_63">
-            <div className="_card_2yjx2_1" role="group" aria-label="Attachment">
-              <div className="_fileType_2yjx2_23">
-                <img src="/@fs/C:/Users/91861/Desktop/prism/visa%20processing/src/assets/doc-pdf-48.svg" width="48" height="48" alt="pdf" />
-              </div>
-              <div className="_content_2yjx2_25">
-                <div className="_filename_2yjx2_27">Flight Ticket.pdf</div>
-                <div className="_meta_2yjx2_29"><span>11 Sep, 2023 | 12:24pm</span><span className="_dot_2yjx2_31"></span><span className="_size_2yjx2_33">13MB</span></div>
-              </div>
-              <div className="_download_2yjx2_35">
-                <img src="/@fs/C:/Users/91861/Desktop/prism/visa%20processing/src/assets/download-28.svg" width="28" height="28" alt="download" style={{ cursor: 'pointer' }} />
-              </div>
-            </div>
-          </div>
-        </div>
+      <div style={{ marginTop: 8 }}>
+        {/* Use the local attachment/card component which imports assets relatively
+            so it continues to work when sharing only this folder. */}
+        <AttachmentCard
+          fileName="Flight Ticket.pdf"
+          datetime="11 Sep, 2023 | 12:24pm"
+          size="13MB"
+          onDownload={() => { /* noop or implement download */ }}
+        />
       </div>
 <br />
   {/* Removed New Visa Details and other inputs per request */}

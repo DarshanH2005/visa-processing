@@ -5,8 +5,8 @@
   background: #ffffff;
   border-radius: 8px;
   padding: 8px 12px;
-  /* inner border removed as requested */
-  border: none;
+  /* use a dashed border to match the upload placeholder style */
+  border: 1px dashed #e6e9ee;
   width: 400px;
 }
 .fileType img { width: 48px; height: 48px; }

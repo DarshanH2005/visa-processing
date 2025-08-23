@@ -26,7 +26,7 @@ const Frame1321314586 = () => {
             <div className="_colEntries_ywcap_113" role="cell">Single</div>
             <div className="_colAction_ywcap_115" role="cell">
               <button className="_deleteBtn_ywcap_119" aria-label="Delete row 1">
-                <img src="/@fs/C:/Users/91861/Desktop/prism/visa%20processing/src/assets/trash-red.svg" alt="delete" width="16" height="17" />
+                <img src={TrashIcon} alt="delete" width="16" height="17" />
               </button>
             </div>
           </div>
